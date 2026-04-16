@@ -1,0 +1,139 @@
+body{
+    margin: 0;
+    font-family: 'Times New Roman',serif;
+    background-color:#24160E;
+    color: rgb(0, 0, 0);
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #B2A28E;
+    color:rgba(0, 0, 0, 0.889);
+}
+
+nav a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: #F1ECE6;
+    font-weight: bold;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'Georgia', serif;
+    font-size: 32px;
+    color: #F5E6D3;
+}
+
+.logo-icon {
+    height: 40px;
+    width: 40px;
+}   
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    margin: 40px 0 20px 0;
+    color: #F5E6D3;
+}
+.products {
+    display: flex;           
+    flex-wrap: wrap;
+    font-family: 'Times New Roman',serif;       
+    gap: 10px;               
+    justify-content: center; 
+    padding: 20px;
+}
+
+
+.product-card {
+    display: flex; 
+    align-items: center;       
+    gap: 20px;   
+    background-color: #F1ECE6;
+    padding: 20px;
+    border-radius: 60px;
+    width: 300px;           
+    font-size: smaller;
+    transition: 0.2s ease;
+}
+
+.product-card:hover {
+    transform: scale(1.043);
+    opacity: 1;
+}
+
+.product-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+    box-shadow: 5px 5px 10px #1F0F11;
+}
+
+
+.button{
+    background-color: #F1ECE6;
+    border: none;
+   cursor: pointer;
+   font-size: 14px;
+   transition: 0.2s ease;
+}
+.button:hover{
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.button:active{
+    transform: scale(0.67);
+}
+
+.sweetyproducts{
+    display: flex;
+    flex-wrap: wrap;
+    font-family: 'Times New Roman',serif;
+    gap: 10px;
+    justify-content: center;
+    padding: 20px;
+}
+
+.sweet-product-card{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: #F1ECE6;
+    padding: 20px;
+    border-radius: 60px;
+    width: 300px;
+    font-size: smaller;
+    transition: 0.2 ease;
+}
+
+.sweet-product-card:hover{
+    transform: scale(1.043);
+    opacity: 1;
+}
+
+.sweet-product-card img{
+    width: 80px;
+    height: 80px;
+    border-radius: 50px;
+    box-shadow: 5px 5px 10px #1F0F11;
+}
+
+.about{
+    padding: 50px;
+    background-color: #B2A28E;
+    text-align: center;
+}
+
+footer{
+   text-align: center;
+   padding: 20px;
+   background-color: #fff;
+   color: #1F0F11;
+}
